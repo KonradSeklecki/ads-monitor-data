@@ -150,6 +150,12 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "00326",
+            "name": "Foti Cecilia",
+            "domain": "analisigrammaticaleonline.it",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "01270",
             "name": "AnderlechtOnline",
             "domain": "anderlecht-online.be",
@@ -2073,6 +2079,11 @@
         {
             "seller_id": "01764",
             "name": "Ultrareach Internet Corp",
+            "seller_type": "PUBLISHER"
+        },
+        {
+            "seller_id": "01799",
+            "name": "UmuroGames",
             "seller_type": "PUBLISHER"
         },
         {
