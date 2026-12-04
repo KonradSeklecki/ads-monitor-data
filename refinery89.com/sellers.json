@@ -951,11 +951,6 @@
             "seller_type": "PUBLISHER"
         },
         {
-            "seller_id": "01774",
-            "name": "homecraftguide",
-            "seller_type": "PUBLISHER"
-        },
-        {
             "seller_id": "00710",
             "name": "KCN MULTIMEDIA MANAGER S.L.",
             "domain": "horoscopeobscur.fr",
@@ -1083,12 +1078,6 @@
             "seller_id": "00854",
             "name": "NUMERIQUEXPERT",
             "domain": "journaldufreenaute.fr",
-            "seller_type": "PUBLISHER"
-        },
-        {
-            "seller_id": "00967",
-            "name": "JRS Media",
-            "domain": "mamasenomas.nl",
             "seller_type": "PUBLISHER"
         },
         {
