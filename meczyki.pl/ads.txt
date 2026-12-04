@@ -1956,3 +1956,39 @@ nobid.io,211925,DIRECT
 152media.info,152m238,RESELLER
 adyoulike.com,7fce09b19c2cf807053ec337ae49a5f0,DIRECT
 trustedstack.com,tsny81tkv,DIRECT
+adform.com, 2227, DIRECT
+adform.com, 281, RESELLER
+adform.com, 3291, RESELLER, 9f5210a2f0999e32
+adform.com, 927, DIRECT, 9f5210a2f0999e32
+adocean-global.com, 83999, RESELLER
+adyoulike.com, f1dfbb7f133fbdb25c96e7d85a5e628b, RESELLER, 4ad745ead2958bf7
+appnexus.com, 13309, RESELLER
+appnexus.com, 1789, RESELLER
+appnexus.com, 7491, RESELLER
+appnexus.com, 8233, RESELLER, f5ab79cb980f11d1
+cmcmedia.pl, 7716062, DIRECT
+google.com, pub-5288942393505373, RESELLER, f08c47fec0942fa0
+google.com, pub-5321339231582974, RESELLER, f08c47fec0942fa0
+google.com, pub-7999244512021366, RESELLER, f08c47fec0942fa0
+google.com, pub-8049433319572150, RESELLER
+google.com, pub-9287803764714515, RESELLER
+groupm.com, 200, RESELLER
+idmnet.pl, 23342238532, DIRECT
+lijit.com, 249425, RESELLER, fafdf38b16bf6b2b
+lijit.com, 420686, RESELLER, fafdf38b16bf6b2b
+lijit.com, 420686-eb, RESELLER, fafdf38b16bf6b2b
+onetag.com, 7b5a139b7412900-OB, RESELLER
+onnetwork.tv, 448846, DIRECT
+openx.com, 558231023, RESELLER, 6a698e2ec38604c6
+pubmatic.com, 162392, DIRECT
+richaudience.com, AI30LtYf2J, RESELLER
+rubiconproject.com, 13510, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 25072, RESELLER, 0bfd66d529a55807
+sigma-media.com.pl, 60, DIRECT
+smartadserver.com, 1057-OB, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 2113-OB, RESELLER, 060d053dcf45cbf3
+themediagrid.com, P19GFJ, RESELLER, 35d5010d7789b49d
+triplelift.com, 13150, RESELLER, 6c33edb13117fd86
+triplelift.com, 13150-EB, RESELLER, 6c33edb13117fd86
+tvp.pl, 04, DIRECT
+yoc.com, 5591, DIRECT

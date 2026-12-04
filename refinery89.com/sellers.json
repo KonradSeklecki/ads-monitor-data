@@ -980,11 +980,6 @@
             "seller_type": "PUBLISHER"
         },
         {
-            "seller_id": "01773",
-            "name": "inamforge",
-            "seller_type": "PUBLISHER"
-        },
-        {
             "seller_id": "01256",
             "name": "Inexpriv",
             "domain": "cine.com",
@@ -2134,6 +2129,11 @@
             "seller_id": "01570",
             "name": "vanguardia.com.mx",
             "domain": "vanguardia.com.mx",
+            "seller_type": "PUBLISHER"
+        },
+        {
+            "seller_id": "01800",
+            "name": "VEESIBLE",
             "seller_type": "PUBLISHER"
         },
         {
