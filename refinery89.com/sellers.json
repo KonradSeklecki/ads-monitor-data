@@ -1483,6 +1483,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01714",
+            "name": "Nius",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "00708",
             "name": "ASSOCIACAO NOVA ESCOLA",
             "domain": "novaescola.org.br",
