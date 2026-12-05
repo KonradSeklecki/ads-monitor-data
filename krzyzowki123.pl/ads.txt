@@ -1450,7 +1450,7 @@ zetaglobal.net,716,RESELLER
 sharethrough.com,5926d422,RESELLER,d53b998a7bd4ecd2
 sharethrough.com,4284,RESELLER,d53b998a7bd4ecd2
 themediagrid.com,HW1PGR,RESELLER,9fac4a4a87c2a44f
-smaato.com,1100057444,RESELLER,07bcf65f187117b4  
+smaato.com,1100057444,RESELLER,07bcf65f187117b4Â Â 
 onetag.com,69f48c2160c8113,RESELLER
 xandr.com,14082,RESELLER
 gumgum.com,16112,RESELLER,ffdef49475d318a9
