@@ -21,6 +21,7 @@ adform.com, 2919, RESELLER, 9f5210a2f0999e32
 adform.com, 306, RESELLER, 9f5210a2f0999e32
 adform.com, 3080, DIRECT, 9f5210a2f0999e32
 adform.com, 3354, RESELLER, 9f5210a2f0999e32
+adform.com, 3448, RESELLER, 9f5210a2f0999e32
 adform.com, 557, DIRECT, 9f5210a2f0999e32
 adform.com, 582, RESELLER, 9f5210a2f0999e32
 adform.com, 768, RESELLER
@@ -148,6 +149,7 @@ emxdgt.com, 1701, DIRECT, 1e1d41537f7cad7f
 emxdgt.com, 2009, RESELLER, 1e1d41537f7cad7f
 emxdgt.com, 2481, RESELLER, 1e1d41537f7cad7f
 emxdgt.com, 66, DIRECT
+eskimi.com, 2020000802, RESELLER
 freewheel.com, 435713, RESELLER
 freewheel.com, 435777, RESELLER
 freewheel.tv, 1133073, RESELLER
@@ -271,6 +273,7 @@ mintegral.com, 10043, RESELLER, 0aeed750c80d6423
 minutemedia.com, 01gya4708ddm, RESELLER
 mobfox.com, 45499, RESELLER
 mobfox.com, 74240, RESELLER
+multibrain.tech, 96817, DIRECT
 nativo.com, 5848, RESELLER, 59521ca7cc5e9fee
 ogury.com, 872a43cc-b37a-4a5b-abca-93795451435e, RESELLER
 ogury.com, 9b3557e1-59f8-4656-849b-313b81c11ce6, RESELLER
@@ -370,6 +373,7 @@ pubmatic.com, 161557, RESELLER, 5d62403b186f2ace
 pubmatic.com, 161593, RESELLER, 5d62403b186f2ace
 pubmatic.com, 161673, RESELLER, 5d62403b186f2ace
 pubmatic.com, 161674, RESELLER, 5d62403b186f2ace
+pubmatic.com, 162270, RESELLER
 pubmatic.com, 162700, DIRECT, 5d62403b186f2ace
 pubmatic.com, 162747, DIRECT, 5d62403b186f2ace
 pubmatic.com, 163238, RESELLER, 5d62403b186f2ace
@@ -440,6 +444,7 @@ rubiconproject.com, 25198, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 25942, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 26184, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 26228, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 26250, RESELLER
 rubiconproject.com, 26800, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 9655, RESELLER, 0bfd66d529a55807
 screencore.io, 292, DIRECT
@@ -573,6 +578,7 @@ triplelift.com, 13482, RESELLER, 6c33edb13117fd86
 triplelift.com, 13636, RESELLER, 6c33edb13117fd86
 triplelift.com, 13636-EB, RESELLER, 6c33edb13117fd86
 triplelift.com, 14073, RESELLER, 6c33edb13117fd86
+triplelift.com, 14851, RESELLER
 triplelift.com, 6419, DIRECT, 6c33edb13117fd86
 triplelift.com, 6419-EB, DIRECT, 6c33edb13117fd86
 triplelift.com, 8683, RESELLER, 6c33edb13117fd86
