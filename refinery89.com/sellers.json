@@ -144,6 +144,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "00414",
+            "name": "AlleCijfers",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "00908",
             "name": "alpha Advertising GmbH",
             "domain": "automagazinplus.de",
@@ -646,6 +651,12 @@
             "seller_id": "01041",
             "name": "ENTER.CO SAS",
             "domain": "enter.co",
+            "seller_type": "PUBLISHER"
+        },
+        {
+            "seller_id": "00141",
+            "name": "EtnoMedia",
+            "domain": "etnomedia.nl",
             "seller_type": "PUBLISHER"
         },
         {
