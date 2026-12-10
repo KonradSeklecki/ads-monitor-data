@@ -108,11 +108,13 @@
         {
             "seller_id": "01793",
             "name": "Adhub Media BB",
+            "domain": "adhubmedia.com",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01785",
             "name": "Ageverif",
+            "domain": "ageverif.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -124,11 +126,13 @@
         {
             "seller_id": "01771",
             "name": "airfryerhealth",
+            "domain": "airfryerhealth.com",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01780",
             "name": "aisaura",
+            "domain": "aisaura.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -146,6 +150,7 @@
         {
             "seller_id": "00414",
             "name": "AlleCijfers",
+            "domain": "allecijfers.nl",
             "seller_type": "PUBLISHER"
         },
         {
@@ -169,6 +174,7 @@
         {
             "seller_id": "01797",
             "name": "Andy's Auto Sport",
+            "domain": "andysautosport.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -186,6 +192,7 @@
         {
             "seller_id": "00214",
             "name": "Aniview Inc",
+            "domain": "aniview.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -257,6 +264,7 @@
         {
             "seller_id": "01792",
             "name": "Bluefieldmedia",
+            "domain": "bluefieldmedia.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -274,6 +282,7 @@
         {
             "seller_id": "01796",
             "name": "Bondar",
+            "domain": "bondar.de",
             "seller_type": "PUBLISHER"
         },
         {
@@ -297,6 +306,7 @@
         {
             "seller_id": "01775",
             "name": "BuddyBoardGames LLC",
+            "domain": "buddyboardgames.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -332,6 +342,7 @@
         {
             "seller_id": "01735",
             "name": "Chatroom2000",
+            "domain": "chatroom2000.de",
             "seller_type": "PUBLISHER"
         },
         {
@@ -403,6 +414,7 @@
         {
             "seller_id": "01738",
             "name": "Cosmose Pte. Ltd BB",
+            "domain": "kaik.ai",
             "seller_type": "PUBLISHER"
         },
         {
@@ -420,6 +432,7 @@
         {
             "seller_id": "01734",
             "name": "CRM Automoto - BB",
+            "domain": "automoto.it",
             "seller_type": "PUBLISHER"
         },
         {
@@ -437,6 +450,7 @@
         {
             "seller_id": "01790",
             "name": "Curizic",
+            "domain": "curizic.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -466,6 +480,7 @@
         {
             "seller_id": "01303",
             "name": "Der Farang",
+            "domain": "der-farang.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -577,6 +592,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01801",
+            "name": "educaplay",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "00819",
             "name": "Edumore",
             "domain": "sommenoefenen.nl",
@@ -609,6 +629,7 @@
         {
             "seller_id": "01772",
             "name": "eKinoTV",
+            "domain": "ekino.ws",
             "seller_type": "PUBLISHER"
         },
         {
@@ -710,6 +731,7 @@
         {
             "seller_id": "01702",
             "name": "FBV Limited",
+            "domain": "footballvikings.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -817,6 +839,7 @@
         {
             "seller_id": "01726",
             "name": "GeenStijl",
+            "domain": "geenstijl.nl",
             "seller_type": "PUBLISHER"
         },
         {
@@ -840,6 +863,7 @@
         {
             "seller_id": "01658",
             "name": "Goupe Nice-matin",
+            "domain": "nicematin.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -863,6 +887,7 @@
         {
             "seller_id": "01756",
             "name": "Grupo Comercio",
+            "domain": "grupoelcomercio.com.pe",
             "seller_type": "PUBLISHER"
         },
         {
@@ -988,6 +1013,7 @@
         {
             "seller_id": "01791",
             "name": "IMP Multimedia",
+            "domain": "imp-multimedia.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1095,6 +1121,7 @@
         {
             "seller_id": "01763",
             "name": "Just Arsenal",
+            "domain": "rocketsportsnetwork.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1274,6 +1301,7 @@
         {
             "seller_id": "01736",
             "name": "Lubimyczytac",
+            "domain": "lubimyczytac.pl",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1297,6 +1325,7 @@
         {
             "seller_id": "01606",
             "name": "Ma\u00e7kolik",
+            "domain": "mackolik.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1380,6 +1409,7 @@
         {
             "seller_id": "01612",
             "name": "Mediazone",
+            "domain": "onedio.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1403,6 +1433,7 @@
         {
             "seller_id": "01490",
             "name": "MegaMedia2.0",
+            "domain": "megamedia.cl",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1444,6 +1475,7 @@
         {
             "seller_id": "00960",
             "name": "MINIJUEGOS",
+            "domain": "minijuegos.mx",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1491,11 +1523,13 @@
         {
             "seller_id": "01758",
             "name": "nextappworks",
+            "domain": "nextappworks.com",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01714",
             "name": "Nius",
+            "domain": "nius.de",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1537,16 +1571,19 @@
         {
             "seller_id": "01787",
             "name": "Oberberg",
+            "domain": "oberberg-aktuell.de",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01765",
             "name": "Obox group",
+            "domain": "praticomedia.com",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01766",
             "name": "Omelete",
+            "domain": "omelete.com.br",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1666,6 +1703,7 @@
         {
             "seller_id": "01776",
             "name": "ProjectAdv - BB",
+            "domain": "zonawrestling.net",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1773,6 +1811,7 @@
         {
             "seller_id": "01701",
             "name": "S Media works B.V",
+            "domain": "weetjes.net",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1916,6 +1955,7 @@
         {
             "seller_id": "01613",
             "name": "Sportagence",
+            "domain": "foot01.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -1939,6 +1979,7 @@
         {
             "seller_id": "01768",
             "name": "Take That Limited",
+            "domain": "lottery.co.uk",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2010,6 +2051,7 @@
         {
             "seller_id": "01416",
             "name": "Today Viral",
+            "domain": "tdmag.nl",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2081,6 +2123,7 @@
         {
             "seller_id": "01777",
             "name": "Ulf Heyden",
+            "domain": "privatefinanzen.de",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2092,11 +2135,13 @@
         {
             "seller_id": "01764",
             "name": "Ultrareach Internet Corp",
+            "domain": "ultrasurfing.com",
             "seller_type": "PUBLISHER"
         },
         {
             "seller_id": "01799",
             "name": "UmuroGames",
+            "domain": "umuro.net",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2150,6 +2195,7 @@
         {
             "seller_id": "01800",
             "name": "VEESIBLE",
+            "domain": "tiscali.it",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2233,6 +2279,7 @@
         {
             "seller_id": "01798",
             "name": "Webedia",
+            "domain": "webedia-group.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2274,6 +2321,7 @@
         {
             "seller_id": "01754",
             "name": "Wildnest",
+            "domain": "americacareerhub.com",
             "seller_type": "PUBLISHER"
         },
         {
@@ -2297,6 +2345,7 @@
         {
             "seller_id": "01749",
             "name": "Zed Abdull",
+            "domain": "wrestleops.com",
             "seller_type": "PUBLISHER"
         },
         {
