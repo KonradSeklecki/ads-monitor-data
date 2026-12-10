@@ -1356,6 +1356,7 @@ webeyemob.com,70107,RESELLER
 wpartner.pl, 22444050393, DIRECT
 wpartner.pl, 364, DIRECT
 wpartner.pl,22444050393,DIRECT
+wpartner.pl,431,DIRECT
 wpartner.pl,idwydawcy,DIRECT
 xad.com, 240, RESELLER, 81cbf0a75a5e0e9a
 xad.com, 958, RESELLER, 81cbf0a75a5e0e9a

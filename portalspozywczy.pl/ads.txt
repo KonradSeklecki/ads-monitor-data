@@ -1947,6 +1947,7 @@ wpartner.pl, 364, DIRECT
 wpartner.pl, 437, DIRECT
 wpartner.pl, 584, DIRECT
 wpartner.pl,22444050393,DIRECT
+wpartner.pl,431,DIRECT
 wpartner.pl,idwydawcy,DIRECT
 x.adprime.com, AJxF6R19a9M6CaTvK, RESELLER
 xad.com, 240, RESELLER, 81cbf0a75a5e0e9a
