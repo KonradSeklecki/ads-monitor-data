@@ -1635,12 +1635,6 @@
             "seller_type": "PUBLISHER"
         },
         {
-            "seller_id": "01742",
-            "name": "PC Setup Basics",
-            "domain": "Pcsetupbasics.com",
-            "seller_type": "PUBLISHER"
-        },
-        {
             "seller_id": "01113",
             "name": "MigueSoft Marketing",
             "domain": "minhasdelicias.com",
@@ -1716,6 +1710,11 @@
             "seller_id": "00362",
             "name": "LIMIT X MEDIA SA DE CV",
             "domain": "prowell.media",
+            "seller_type": "PUBLISHER"
+        },
+        {
+            "seller_id": "01006",
+            "name": "PSVinside",
             "seller_type": "PUBLISHER"
         },
         {
