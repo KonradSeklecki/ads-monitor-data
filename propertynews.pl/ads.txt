@@ -150,6 +150,7 @@ adyoulike.com, c1cb20fa2bbc39a8f2ec564ac0c157f7, DIRECT
 adyoulike.com, c1cb20fa2bbc39a8f2ec564ac0c157f7, RESELLER
 adyoulike.com, d47142c399441c4bad6cfa440002cce8, DIRECT
 adyoulike.com, f1dfbb7f133fbdb25c96e7d85a5e628b, RESELLER
+adyoulike.com, f1dfbb7f133fbdb25c96e7d85a5e628b, RESELLER, 4ad745ead2958bf7
 adyoulike.com,16b87fd2fa41ddc6e584a7ef30df0eb3,DIRECT,4ad745ead2958bf7
 adyoulike.com,7fce09b19c2cf807053ec337ae49a5f0,DIRECT
 adyoulike.com,83d15ef72d387a1e60e5a1399a2b0c03,DIRECT
@@ -188,6 +189,7 @@ appads.in,107606,RESELLER#LOOPME
 appbroda.com, 1023, DIRECT
 applixir.com, DAA, DIRECT
 appnexus.com, 10040, RESELLER
+appnexus.com, 10040, RESELLER, f5ab79cb980f11d1
 appnexus.com, 10176, RESELLER, f5ab79cb980f11d1
 appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
 appnexus.com, 10239, RESELLER, f5ab79cb980f11d1
@@ -206,6 +208,7 @@ appnexus.com, 1199, RESELLER, f5ab79cb980f11d1
 appnexus.com, 12290, RESELLER, f5ab79cb980f11d1
 appnexus.com, 12976, RESELLER, f5ab79cb980f11d1
 appnexus.com, 13099, RESELLER
+appnexus.com, 13099, RESELLER, f5ab79cb980f11d1
 appnexus.com, 13309, RESELLER
 appnexus.com, 13411, RESELLER
 appnexus.com, 13412, RESELLER
@@ -250,6 +253,7 @@ appnexus.com, 7763, RESELLER, f5ab79cb980f11d1
 appnexus.com, 7837, RESELLER, f5ab79cb980f11d1
 appnexus.com, 8183, RESELLER, f5ab79cb980f11d1
 appnexus.com, 8233, RESELLER
+appnexus.com, 8233, RESELLER, f5ab79cb980f11d1
 appnexus.com, 8738, RESELLER, f5ab79cb980f11d1
 appnexus.com, 8804, RESELLER
 appnexus.com, 8833, RESELLER, f5ab79cb980f11d1
@@ -527,6 +531,7 @@ google.com, pub-5288942393505373, RESELLER, f08c47fec0942fa0
 google.com, pub-5321339231582974, RESELLER, f08c47fec0942fa0
 google.com, pub-5413329544040947, RESELLER, f08c47fec0942fa0
 google.com, pub-5443361439335742, DIRECT
+google.com, pub-5443361439335742, RESELLER
 google.com, pub-5443361439335742, RESELLER, f08c47fec0942fa0
 google.com, pub-5447071101362623, DIRECT, f08c47fec0942fa0
 google.com, pub-5512390705137507, RESELLER, f08c47fec0942fa0
@@ -708,6 +713,7 @@ lijit.com, 244287, RESELLER, fafdf38b16bf6b2b
 lijit.com, 244287-eb, DIRECT, fafdf38b16bf6b2b
 lijit.com, 244287-eb, RESELLER, fafdf38b16bf6b2b
 lijit.com, 249425, RESELLER
+lijit.com, 249425, RESELLER, fafdf38b16bf6b2b
 lijit.com, 257429, RESELLER, fafdf38b16bf6b2b
 lijit.com, 257429-eb, RESELLER, fafdf38b16bf6b2b
 lijit.com, 257618, RESELLER, fafdf38b16bf6b2b
@@ -842,6 +848,7 @@ onetag.com, 894a3f52ea9e6d4-OB, RESELLER
 onetag.com, 894a7df6a5f7180-ob, DIRECT
 onetag.com, 8c90176af2e65c8, RESELLER
 onetag.com, 8d4b087143c49f0, RESELLER
+onetag.com, 9383f01b6e69310, RESELLER
 onetag.com,5b3be34769d5686,DIRECT
 onetag.com,5b3be34769d5686-ob,DIRECT
 onetag.com,5cca11704094eb8,RESELLER
@@ -1184,7 +1191,9 @@ rubiconproject.com, 12186, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 12266, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 13132, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 13510, RESELLER
+rubiconproject.com, 13510, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 13732, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 15268, RESELLER
 rubiconproject.com, 15268, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 16114, RESELLER
 rubiconproject.com, 16114, RESELLER, 0bfd66d529a55807
@@ -1633,6 +1642,7 @@ video.unrulymedia.com, 498216989, RESELLER
 video.unrulymedia.com, 533898005, RESELLER
 video.unrulymedia.com, 5672421953199218469, RESELLER
 video.unrulymedia.com, 583925374, RESELLER
+video.unrulymedia.com, 586616193, RESELLER
 video.unrulymedia.com, 592728597, RESELLER
 video.unrulymedia.com, 703273072, RESELLER
 video.unrulymedia.com, 799061815, RESELLER
