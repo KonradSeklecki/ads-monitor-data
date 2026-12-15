@@ -1517,3 +1517,6 @@ trustedstack.com,TS5343JEP,DIRECT
 video.unrulymedia.com,799061815,RESELLER
 yieldmonk.com,23151547036,DIRECT
 zetaglobal.net,964,RESELLER
+wpartner.pl,431,DIRECT
+rtbhouse.com,xpsldtnx92xnggfb6ith,RESELLER,4f3b94578e85950c
+adform.com,3354,RESELLER,9f5210a2f0999e32

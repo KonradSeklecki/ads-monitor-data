@@ -1599,6 +1599,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01802",
+            "name": "onlinetvrecorder",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "01072",
             "name": "OMN",
             "domain": "oracionmilagrosa.com",
