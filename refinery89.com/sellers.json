@@ -1130,6 +1130,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01805",
+            "name": "Kasper Christensen",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "01084",
             "name": "KIDSENKURKEN",
             "domain": "kidsenkurken.nl",
