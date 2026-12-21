@@ -1392,7 +1392,6 @@ yeahmobi.com, 113772, RESELLER
 e-planning.net, 949b688810cb7439, RESELLER, c1ba615865ed87b2
 connectad.io, 328, RESELLER, 85ac85a30c93b3e5
 vidoomy.com, 1777325, RESELLER
-betweendigital.com, 44937, RESELLER
 admixer.com, 5a0e3544-8d64-495e-9042-ed450f205817, RESELLER
 sigma-media.com.pl, 53, DIRECT
 adform.com, 3030, RESELLER, 9f5210a2f0999e32
