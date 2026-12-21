@@ -117,6 +117,12 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "00845",
+            "name": "AdSight",
+            "domain": "infoheute.de",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "01785",
             "name": "Ageverif",
             "domain": "ageverif.com",
