@@ -1,3 +1,4 @@
+OWNERDOMAIN=ovgrupa.pl
 google.com, pub-7033621336142105, DIRECT, f08c47fec0942fa0
 google.com, pub-5339676118062148, DIRECT, f08c47fec0942fa0
 #ads.txt_Stroeer_16_06_2026
