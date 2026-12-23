@@ -1,4 +1,5 @@
 google.com, pub-3538915572409149, DIRECT, f08c47fec0942fa0
+pub-9545748121953038, DIRECT, f08c47fec0942fa0
 
 #ads.txt_Stroeer_01_12_2026
 adform.com, 716, RESELLER
