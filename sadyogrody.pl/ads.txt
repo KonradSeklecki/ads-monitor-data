@@ -1167,7 +1167,6 @@ openx.com, 537100188, RESELLER, 6a698e2ec38604c6
 openx.com, 537120048, RESELLER, 6a698e2ec38604c6
 openx.com, 537120563, RESELLER, 6a698e2ec38604c6
 openx.com, 537120960, RESELLER, 6a698e2ec38604c6
-openx.com, 537140488, RESELLER, 6a698e2ec38604c6
 openx.com, 537143793, DIRECT
 openx.com, 537145117, RESELLER, 6a698e2ec38604c6
 openx.com, 537145117, RESELLER, a698e2ec38604c6
@@ -1309,7 +1308,6 @@ pubmatic.com, 156325, RESELLER, 5d62403b186f2ace
 pubmatic.com, 156383, RESELLER, 5d62403b186f2ace
 pubmatic.com, 156410, RESELLER, 5d62403b186f2ace
 pubmatic.com, 156423, RESELLER, 5d62403b186f2ace
-pubmatic.com, 156425, RESELLER, 5d62403b186f2ace
 pubmatic.com, 156437, RESELLER
 pubmatic.com, 156439, RESELLER
 pubmatic.com, 156439, RESELLER, 5d62403b186f2ace
@@ -1396,7 +1394,6 @@ pubmatic.com, 162392, DIRECT
 pubmatic.com, 162539, RESELLER, 5d62403b186f2ace
 pubmatic.com, 162700, DIRECT, 5d62403b186f2ace
 pubmatic.com, 162747, DIRECT, 5d62403b186f2ace
-pubmatic.com, 162747, RESELLER, 5d62403b186f2ace
 pubmatic.com, 162817, RESELLER, 5d62403b186f2ace
 pubmatic.com, 162902, RESELLER, 5d62403b186f2ace
 pubmatic.com, 162914, RESELLER, 5d62403b186f2ace
@@ -2149,7 +2146,6 @@ video.unrulymedia.com, 273421059, RESELLER
 video.unrulymedia.com, 2736329702851206590, RESELLER
 video.unrulymedia.com, 297618916, RESELLER
 video.unrulymedia.com, 2979066401945419350, RESELLER
-video.unrulymedia.com, 335119963, RESELLER
 video.unrulymedia.com, 351169317, RESELLER
 video.unrulymedia.com, 3611299104, RESELLER
 video.unrulymedia.com, 3948367200, RESELLER
