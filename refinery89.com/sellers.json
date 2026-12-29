@@ -1619,6 +1619,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01807",
+            "name": "Oneinamoon",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "00400",
             "name": "Online Sports Publishing B.V.",
             "domain": "soccerstats.com",
