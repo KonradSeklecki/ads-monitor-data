@@ -501,6 +501,11 @@
             "seller_type": "PUBLISHER"
         },
         {
+            "seller_id": "01806",
+            "name": "deutsches-architekturforum",
+            "seller_type": "PUBLISHER"
+        },
+        {
             "seller_id": "01622",
             "name": "yucatan.com.mx",
             "domain": "yucatan.com.mx",
